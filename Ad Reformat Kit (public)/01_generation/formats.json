@@ -1,0 +1,1044 @@
+[
+  {
+    "format": "photo_ad",
+    "slot_size": "672x336",
+    "api_size": "1664x832",
+    "presets": [
+      "regular",
+      "real_life_mocks"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "if_present"
+  },
+  {
+    "format": "mobile_poster",
+    "slot_size": "470x705",
+    "api_size": "976x1456",
+    "presets": [
+      "regular",
+      "real_life_mocks"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.062404371584699456,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "full_height",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "if_present"
+  },
+  {
+    "format": "medium_rectangle",
+    "slot_size": "512x432",
+    "api_size": "1296x1088",
+    "presets": [
+      "regular"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06221307727480567,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "if_present"
+  },
+  {
+    "format": "real_time_rectangle",
+    "slot_size": "512x432",
+    "api_size": "1296x1088",
+    "presets": [
+      "regular"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06221307727480567,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "as_source",
+    "branding": "keep",
+    "text": "swap_headline",
+    "cta": "if_present",
+    "overrides": [
+      "R8"
+    ]
+  },
+  {
+    "format": "banner_01",
+    "slot_size": "609x95",
+    "api_size": "2064x688",
+    "presets": [
+      "regular",
+      "real_life_mocks"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06,
+      "band": true
+    },
+    "composition": "band",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "never_add",
+    "crop": "to_band",
+    "overrides": [
+      "R10"
+    ]
+  },
+  {
+    "format": "banner_02",
+    "slot_size": "480x132",
+    "api_size": "2064x688",
+    "presets": [
+      "regular",
+      "real_life_mocks"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.13699999999999998,
+      "band": false
+    },
+    "composition": "band",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "never_add"
+  },
+  {
+    "format": "banner_extra_long",
+    "slot_size": "885x95",
+    "api_size": "2064x688",
+    "presets": [
+      "real_life_mocks"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06,
+      "band": true
+    },
+    "composition": "band",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "never_add",
+    "overrides": [
+      "R10"
+    ]
+  },
+  {
+    "format": "skin",
+    "slot_size": "1500x947",
+    "api_size": "1488x944",
+    "presets": [
+      "regular",
+      "real_life_mocks",
+      "nfl"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.015,
+      "y": 0.01735101694915251,
+      "band": false
+    },
+    "composition": "edges",
+    "branding": "keep",
+    "text": "main_only",
+    "cta": "if_present",
+    "overrides": [
+      "R12"
+    ],
+    "clear_zone": [
+      0.18,
+      0.2,
+      0.82,
+      1.0
+    ],
+    "safe_inset": 0.015
+  },
+  {
+    "format": "preroll",
+    "slot_size": "1048x607",
+    "api_size": "1552x896",
+    "presets": [
+      "regular",
+      "real_life_mocks"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06142733402401537,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R11"
+    ]
+  },
+  {
+    "format": "poster_long",
+    "slot_size": "486x1000",
+    "api_size": "832x1696",
+    "presets": [
+      "real_life_mocks"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06409538461538464,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "if_present"
+  },
+  {
+    "format": "matching_pairs_cover",
+    "slot_size": "1080x1920",
+    "api_size": "896x1584",
+    "presets": [
+      "regular"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06245535714285711,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "one_subject",
+    "branding": "product_only",
+    "text": "strip_campaign",
+    "cta": "remove",
+    "overrides": [
+      "R9"
+    ]
+  },
+  {
+    "format": "matching_pairs_back",
+    "slot_size": "1024x1024",
+    "api_size": "1184x1184",
+    "presets": [
+      "regular"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "one_subject",
+    "branding": "product_only",
+    "text": "strip_campaign",
+    "cta": "remove",
+    "overrides": [
+      "R9"
+    ]
+  },
+  {
+    "format": "quiz_cover",
+    "slot_size": "1080x1920",
+    "api_size": "896x1584",
+    "presets": [],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06245535714285711,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "scene",
+    "branding": "product_only",
+    "text": "strip_campaign",
+    "cta": "remove",
+    "overrides": [
+      "R18"
+    ]
+  },
+  {
+    "format": "social_story",
+    "slot_size": "1080x1920",
+    "api_size": "896x1584",
+    "presets": [
+      "social"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06245535714285711,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "native_story",
+    "branding": "none",
+    "text": "none",
+    "cta": "remove",
+    "overrides": [
+      "R13"
+    ]
+  },
+  {
+    "format": "social_reel",
+    "slot_size": "1080x1920",
+    "api_size": "896x1584",
+    "presets": [
+      "social"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06245535714285711,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "native_reel",
+    "branding": "none",
+    "text": "none",
+    "cta": "remove",
+    "overrides": [
+      "R13"
+    ]
+  },
+  {
+    "format": "social_image",
+    "slot_size": "1080x1350",
+    "api_size": "1056x1328",
+    "presets": [
+      "social"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06265060240963859,
+      "band": false
+    },
+    "composition": "native",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R13"
+    ]
+  },
+  {
+    "format": "social_carousel",
+    "slot_size": "1080x1350",
+    "api_size": "1056x1328",
+    "presets": [
+      "social"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06265060240963859,
+      "band": false
+    },
+    "composition": "one_subject",
+    "branding": "product_only",
+    "text": "strip_campaign",
+    "cta": "remove",
+    "overrides": [
+      "R13"
+    ]
+  },
+  {
+    "format": "mobile_poster_prism_02",
+    "slot_size": "470x705",
+    "api_size": "976x1456",
+    "presets": [
+      "prism"
+    ],
+    "images_sent": "1: the finished mobile_poster render; 2..: other products of the campaign, if the run gives any",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.062404371584699456,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "poster_design",
+    "branding": "keep",
+    "text": "match_picture",
+    "cta": "keep",
+    "overrides": [
+      "R13",
+      "R14"
+    ],
+    "input": "mobile_poster",
+    "clear_zone": [
+      0.0,
+      0.9,
+      1.0,
+      1.0
+    ],
+    "face": 2
+  },
+  {
+    "format": "mobile_poster_prism_03",
+    "slot_size": "470x705",
+    "api_size": "976x1456",
+    "presets": [
+      "prism"
+    ],
+    "images_sent": "1: the finished mobile_poster render; 2..: other products of the campaign, if the run gives any",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.062404371584699456,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "poster_design",
+    "branding": "keep",
+    "text": "match_picture",
+    "cta": "keep",
+    "overrides": [
+      "R13",
+      "R14"
+    ],
+    "input": "mobile_poster",
+    "clear_zone": [
+      0.0,
+      0.9,
+      1.0,
+      1.0
+    ],
+    "face": 3
+  },
+  {
+    "format": "mobile_poster_prism_04",
+    "slot_size": "470x705",
+    "api_size": "976x1456",
+    "presets": [
+      "prism"
+    ],
+    "images_sent": "1: the finished mobile_poster render; 2..: other products of the campaign, if the run gives any",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.062404371584699456,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "poster_design",
+    "branding": "keep",
+    "text": "match_picture",
+    "cta": "keep",
+    "overrides": [
+      "R13",
+      "R14"
+    ],
+    "input": "mobile_poster",
+    "clear_zone": [
+      0.0,
+      0.9,
+      1.0,
+      1.0
+    ],
+    "face": 4
+  },
+  {
+    "format": "game",
+    "slot_size": "1254x1254",
+    "api_size": "1184x1184",
+    "presets": [
+      "nfl"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the base ad",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R17"
+    ],
+    "template": "templates/nfl_game_base.png"
+  },
+  {
+    "format": "jersey",
+    "slot_size": "1535x1025",
+    "api_size": "1440x960",
+    "presets": [],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the club's kit",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "jersey_swap",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "remove",
+    "overrides": [
+      "R20"
+    ],
+    "template": "templates/jersey_base.png",
+    "background": "transparent",
+    "quality": "high",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_01",
+    "slot_size": "1672x941",
+    "api_size": "1568x880",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_01.png",
+    "file_name": "scene_01",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_02",
+    "slot_size": "1671x941",
+    "api_size": "1568x880",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_02.png",
+    "file_name": "scene_02",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_03",
+    "slot_size": "1672x941",
+    "api_size": "1568x880",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_03.png",
+    "file_name": "scene_03",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_04",
+    "slot_size": "1671x941",
+    "api_size": "1568x880",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_04.png",
+    "file_name": "scene_04",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_05",
+    "slot_size": "1672x941",
+    "api_size": "1568x880",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_05.png",
+    "file_name": "scene_05",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_06",
+    "slot_size": "1670x941",
+    "api_size": "1584x896",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_06.png",
+    "file_name": "scene_06",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_07",
+    "slot_size": "1672x941",
+    "api_size": "1568x880",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_07.png",
+    "file_name": "scene_07",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_08",
+    "slot_size": "1672x941",
+    "api_size": "1568x880",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_08.png",
+    "file_name": "scene_08",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_09",
+    "slot_size": "1448x1086",
+    "api_size": "1360x1024",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_09.png",
+    "file_name": "scene_09",
+    "standalone": true
+  },
+  {
+    "format": "wwc_scene_10",
+    "slot_size": "1024x765",
+    "api_size": "1376x1024",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_scene_10.png",
+    "file_name": "scene_10",
+    "standalone": true
+  },
+  {
+    "format": "wwc_hoc_sunset",
+    "slot_size": "1672x941",
+    "api_size": "1568x880",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_hoc_sunset.png",
+    "file_name": "home_of_creators_sunset",
+    "standalone": true
+  },
+  {
+    "format": "wwc_story_01",
+    "slot_size": "853x1844",
+    "api_size": "800x1744",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_story_01.png",
+    "file_name": "story_01",
+    "standalone": true
+  },
+  {
+    "format": "wwc_story_02",
+    "slot_size": "941x1672",
+    "api_size": "896x1584",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_story_02.png",
+    "file_name": "story_02",
+    "standalone": true
+  },
+  {
+    "format": "wwc_story_03",
+    "slot_size": "941x1671",
+    "api_size": "896x1584",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the brand's colour logo; 3: a product photo, only when the run names a product",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "fixed_scene",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R24"
+    ],
+    "template": "templates/wwc_story_03.png",
+    "file_name": "story_03",
+    "standalone": true
+  },
+  {
+    "format": "wwc_jersey",
+    "slot_size": "1080x1456",
+    "api_size": "1024x1376",
+    "presets": [],
+    "images_sent": "1: a fixed template scene (not in this kit); 2: the club's kit",
+    "checked_by_qa": false,
+    "safe_area": null,
+    "composition": "jersey_swap",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "remove",
+    "overrides": [
+      "R20"
+    ],
+    "template": "templates/wwc_jersey_base.png",
+    "background": "transparent",
+    "quality": "high",
+    "standalone": true
+  },
+  {
+    "format": "nfl_photo_ad",
+    "slot_size": "672x336",
+    "api_size": "1664x832",
+    "presets": [
+      "nfl"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "if_present",
+    "overrides": [
+      "R16"
+    ]
+  },
+  {
+    "format": "nfl_banner_02",
+    "slot_size": "480x132",
+    "api_size": "2064x688",
+    "presets": [
+      "nfl"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.13699999999999998,
+      "band": false
+    },
+    "composition": "band",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "never_add",
+    "overrides": [
+      "R16"
+    ]
+  },
+  {
+    "format": "nfl_preroll",
+    "slot_size": "1048x607",
+    "api_size": "1552x896",
+    "presets": [
+      "nfl"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06142733402401537,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "logo_only",
+    "text": "strip",
+    "cta": "remove",
+    "overrides": [
+      "R11",
+      "R16"
+    ]
+  },
+  {
+    "format": "nfl_poster_long",
+    "slot_size": "486x1000",
+    "api_size": "832x1696",
+    "presets": [
+      "nfl"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06409538461538464,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "if_present",
+    "overrides": [
+      "R16"
+    ]
+  },
+  {
+    "format": "nfl_banner_extra_long",
+    "slot_size": "885x95",
+    "api_size": "2064x688",
+    "presets": [
+      "nfl"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06,
+      "band": true
+    },
+    "composition": "band",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "never_add",
+    "crop": "to_band",
+    "overrides": [
+      "R10",
+      "R16"
+    ]
+  },
+  {
+    "format": "photo_ad_live_push",
+    "slot_size": "672x336",
+    "api_size": "1664x832",
+    "presets": [],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "swap_headline",
+    "cta": "if_present",
+    "overrides": [
+      "R21"
+    ]
+  },
+  {
+    "format": "medium_rectangle_raffle",
+    "slot_size": "512x432",
+    "api_size": "1296x1088",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06221307727480567,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "keep",
+    "cta": "add_raffle",
+    "overrides": [
+      "R22"
+    ]
+  },
+  {
+    "format": "social_giveaway",
+    "slot_size": "1080x1350",
+    "api_size": "1056x1328",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06265060240963859,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "new_headline",
+    "cta": "remove",
+    "overrides": [
+      "R12",
+      "R23"
+    ]
+  },
+  {
+    "format": "social_home_of_creators",
+    "slot_size": "1080x1350",
+    "api_size": "1056x1328",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06,
+      "y": 0.06265060240963859,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "keep",
+    "text": "new_headline",
+    "cta": "remove",
+    "overrides": [
+      "R12",
+      "R26"
+    ]
+  },
+  {
+    "format": "preroll_home_of_creators",
+    "slot_size": "1048x607",
+    "api_size": "1552x896",
+    "presets": [
+      "wwc27"
+    ],
+    "images_sent": "1: the base ad",
+    "checked_by_qa": true,
+    "safe_area": {
+      "x": 0.06142733402401537,
+      "y": 0.06,
+      "band": false
+    },
+    "composition": "centre",
+    "branding": "logo_only",
+    "text": "new_headline",
+    "cta": "remove",
+    "overrides": [
+      "R12",
+      "R26"
+    ]
+  }
+]

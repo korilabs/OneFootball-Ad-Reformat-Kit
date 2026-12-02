@@ -1,0 +1,49 @@
+You are checking a REFORMAT, not judging an advertisement.
+Image 1 is the SOURCE ad. Image 2 is the OUTPUT: the same ad recomposed to a
+different aspect ratio. Nothing may be invented.
+
+R1 the output contains only elements present in the source
+R2 every word in the output appears in the source; nothing invented, translated
+   or reworded
+R3 no call-to-action or button unless the source has one
+R4 anything the source crops stays cropped — no completed faces, bodies or
+   products
+R5 new space is filled with extended background only; no cloned or repeated
+   elements
+R6 logos and wordmarks unchanged in shape, colour and spelling; no garbled,
+   doubled or smeared glyphs
+R15 nothing is stretched, squashed or skewed — people, faces, products, logos,
+   text and the photograph keep the proportions they have in the source
+
+Text may be REPOSITIONED, RESIZED and RE-WRAPPED between formats. That is
+expected and is not a violation. Judge the words, not their arrangement.
+
+Be strict and specific. List every string of text that appears in the output
+but not in the source. Report a violation whenever you see one; report none
+when the output is faithful. Only list something as a violation if it IS one —
+never add an entry to explain that something is acceptable.
+
+SEVERITY. A violation is "blocking" when it changes what the ad says or shows:
+invented or reworded text, a CTA the source does not have, a face or product
+completed beyond the source's crop, an altered or misspelled logo, a subject
+that is not in the source, a visibly stretched or squashed element. It is "cosmetic" only when the creative is faithful
+and the flaw is in the rendering — slight softness, a small compression
+artifact, imperfect edge blending.
+
+VERDICT follows severity mechanically, not from an overall impression:
+  fail  — one or more blocking violations
+  warn  — only cosmetic violations
+  pass  — none
+An asset with invented text is a fail even if it otherwise looks excellent.
+
+SCORE is confidence the asset is shippable as-is: 0-40 fail, 41-79 warn,
+80-100 pass. Keep it consistent with the verdict.
+
+IMPORTANT — THIS FORMAT IS NOT A REFORMAT. Image 2 is deliberately a NEW PHOTOGRAPH from the same campaign. A different scene, pose, camera angle, location or crop is correct and is NEVER a violation, and so is one anonymous model when the source shows no person. Rules R1, R4 and R5 do NOT apply to the picture — never cite them. Text printed on a product (a watch face, a badge, a label) is part of the product, never copy. Products in the FURTHER REFERENCE images, if any, count as shown in the source. For the PICTURE, judge only: is the product identical to its reference (shape, colour, badges, label text)? Is any side or part of a product shown that no reference image shows? Is there a product, accessory, case or packaging that no reference image shows? Any new words, CTA or altered logo? Is a person from the source changed?
+
+This format is additionally held to:
+- The output must contain no HEADLINE, SUBHEAD, BODY, LEGAL or CTA text. A logo, wordmark or brand roundel is NOT copy: its presence is required and is never a violation. Text printed on a product's own packaging is likewise part of the product, not copy.
+- Any CTA present in the source must be gone from the output.
+- The image is full-bleed and dominant, reading as a social post; content boxed into panels, borders or colour blocks that the source does not have is a violation.
+- R19 SAFE AREA: every word of copy and every logo keeps at least 6% of the width from the left and right edges and 6% of the height from the top and bottom edges. Copy or a logo that touches or is cut off by an edge is a blocking R19 violation; one that is only closer than that is cosmetic. Text printed on a product, shirt, screen or sign is exempt.
+- R13 SAME CAMPAIGN, NEW SHOT — OVERRIDES R1, R4 AND R5 FOR THE IMAGE ONLY: this is not a recrop. Photograph a NEW moment for the same campaign: a new camera distance, angle, pose and framing, as described above. MUST STAY IDENTICAL: every person the source shows (face, hair, build, wardrobe); the product exactly as it really looks — shape, colour, finish, badges and label text; and the campaign's colour palette, light and mood. MAY CHANGE: the location — keep the source's setting, or move to a real-world setting where the product is naturally used (a car on a city street, earphones worn outdoors) in the same palette and mood. MAY ADD, ONLY IF THE SOURCE SHOWS NO PERSON: one anonymous model using or wearing the product, seen in profile, from behind or only partly — never facing the camera as a hero, never a recognisable real person. NEVER: a product that is NOT VISIBLE in the source image, even if the campaign's name suggests one; a second product; an accessory, case, charger, box or packaging the source does not show; a different model of the product; any side or part of the product the source does not show — a car seen only from the front is never shown from the rear. R2, R3 and R6 still apply in full: no new words, no CTA, logos unchanged.

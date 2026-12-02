@@ -1,0 +1,20 @@
+This image is an advertisement. The words listed below were
+found near its edges. For each one, say whether it is:
+  ad      - the advertisement's own copy or branding placed on it: headline,
+            body text, legal or small print, price, call to action, button, or
+            a logo or wordmark set on the ad
+  scene   - text that belongs to the photographed scene: printed on a product,
+            packaging, clothing, a shirt number, a phone or laptop screen, a
+            sign, a stadium board or scoreboard, or painted on a wall
+A brand's own name or slogan is SCENE when it is part of the photograph — on
+pitch-side boards, a banner in the stands, a wall, a jersey, a product — even
+though it is the advertiser's brand. Text repeated several times across the
+frame is almost always boards or signage. Only copy and logos laid over the
+picture as the ad's design are "ad".
+Each word also comes as its own close-up crop, numbered to match, so you can
+see whether it sits on a board, a wall or a product, or over the picture.
+For every number, first say what surface the letters sit on, judged from its
+close-up: laid over the picture as part of the ad's design, or printed on
+something in the photograph (clothing, a product, a board, a screen). Lettering
+on clothing is on clothing even when it is the advertiser's own wordmark in its
+logo lettering. Then answer kind.

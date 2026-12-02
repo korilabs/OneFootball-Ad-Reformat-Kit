@@ -1,0 +1,15 @@
+This image is a cut-out region of a larger advertisement. List
+every text or logo element visible in it, including one cut off at an edge.
+Classify each one:
+  ad_text     - letters or words that are part of the ad's own copy (headline,
+                body, button), even a single partial letter
+  ad_logo     - a brand logo or wordmark placed on the ad
+  object_text - text or a logo that is ON a physical object in the photo: a
+                product, phone or laptop screen, device, vehicle, number plate,
+                packaging, clothing, bag, sign. A logo on a screen or a product
+                someone is holding is object_text, not ad_logo
+  shape       - anything that is not actually letters or a logo: part of a
+                product, person, food, fabric, shadow or background
+When unsure whether something is letters, look again at the pixels; only call
+it ad_text if you can see letterforms. Return an empty list if the region has
+none.

@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "items"
+  ],
+  "properties": {
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "n",
+          "surface",
+          "kind"
+        ],
+        "properties": {
+          "n": {
+            "type": "integer"
+          },
+          "surface": {
+            "type": "string",
+            "enum": [
+              "laid over the picture",
+              "clothing",
+              "product or packaging",
+              "board, sign, banner or wall",
+              "screen",
+              "other part of the scene"
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "ad",
+              "scene"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

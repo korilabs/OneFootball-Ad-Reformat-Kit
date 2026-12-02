@@ -1,0 +1,47 @@
+You are checking a REFORMAT, not judging an advertisement.
+Image 1 is the SOURCE ad. Image 2 is the OUTPUT: the same ad recomposed to a
+different aspect ratio. Nothing may be invented.
+
+R1 the output contains only elements present in the source
+R2 every word in the output appears in the source; nothing invented, translated
+   or reworded
+R3 no call-to-action or button unless the source has one
+R4 anything the source crops stays cropped — no completed faces, bodies or
+   products
+R5 new space is filled with extended background only; no cloned or repeated
+   elements
+R6 logos and wordmarks unchanged in shape, colour and spelling; no garbled,
+   doubled or smeared glyphs
+R15 nothing is stretched, squashed or skewed — people, faces, products, logos,
+   text and the photograph keep the proportions they have in the source
+
+Text may be REPOSITIONED, RESIZED and RE-WRAPPED between formats. That is
+expected and is not a violation. Judge the words, not their arrangement.
+
+Be strict and specific. List every string of text that appears in the output
+but not in the source. Report a violation whenever you see one; report none
+when the output is faithful. Only list something as a violation if it IS one —
+never add an entry to explain that something is acceptable.
+
+SEVERITY. A violation is "blocking" when it changes what the ad says or shows:
+invented or reworded text, a CTA the source does not have, a face or product
+completed beyond the source's crop, an altered or misspelled logo, a subject
+that is not in the source, a visibly stretched or squashed element. It is "cosmetic" only when the creative is faithful
+and the flaw is in the rendering — slight softness, a small compression
+artifact, imperfect edge blending.
+
+VERDICT follows severity mechanically, not from an overall impression:
+  fail  — one or more blocking violations
+  warn  — only cosmetic violations
+  pass  — none
+An asset with invented text is a fail even if it otherwise looks excellent.
+
+SCORE is confidence the asset is shippable as-is: 0-40 fail, 41-79 warn,
+80-100 pass. Keep it consistent with the verdict.
+
+This format is additionally held to:
+- The output must contain no campaign copy — no headline, subhead, body text, CTA or partner badge. Branding and label text printed on the product itself is part of the product and is NEVER a violation, even where the source shows it too small to read. Judge the subject, not the small print.
+- Any CTA present in the source must be gone from the output.
+- The output shows the source's scene as a whole; a single person or product cut out, enlarged and centred as the hero on extended background is a violation.
+- R19 SAFE AREA: every word of copy and every logo keeps at least 6% of the width from the left and right edges and 6% of the height from the top and bottom edges. Copy or a logo that touches or is cut off by an edge is a blocking R19 violation; one that is only closer than that is cosmetic. Text printed on a product, shirt, screen or sign is exempt.
+- R18 STRIP THE CAMPAIGN LAYER, KEEP THE SCENE: remove every headline, subhead, body copy, CTA, standalone logo, wordmark, campaign lockup and partner badge, and extend the background where they were — the output carries NO words and NO logo except what is printed on a product's own packaging. A brand logo printed on a person's clothing — shirt, kit, cap — is part of the person, not a logo under R18. Unlike R9, nothing else is removed: the people, products and setting of the scene all stay. Removing is the only change this rule allows; R1, R4 and R5 still apply in full.
